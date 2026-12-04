@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { SITE } from './src/config.js';
+import { THEMES } from './src/themes.js';
 
 /* Emits robots.txt on every build, and sitemap.xml (with hreflang pairs
    for English and Hindi) once SITE.siteUrl is set in src/config.js. */
@@ -41,8 +42,28 @@ function seoFiles() {
   };
 }
 
+/* Writes the colour-theme start-up script into index.html: it applies
+   SITE.theme (or a ?theme=… preview, kept for the visit) before the first
+   paint, and sets the mobile browser bar colour to match. */
+function themeBoot() {
+  return {
+    name: 'theme-boot',
+    transformIndexHtml: {
+      order: 'pre',
+      handler(html) {
+        const fallback = THEMES[SITE.theme] ? SITE.theme : 'burgundy';
+        const script = `(function(){var T=${JSON.stringify(THEMES)},d=${JSON.stringify(fallback)},k='skb-theme',t=d;
+try{var q=new URLSearchParams(location.search).get('theme');if(q&&T[q]){if(q===d)sessionStorage.removeItem(k);else sessionStorage.setItem(k,q);}var s=sessionStorage.getItem(k);if(s&&T[s])t=s;}catch(e){}
+var r=document.documentElement,c=T[t];r.setAttribute('data-theme',t);r.style.setProperty('--boot-deep',c.deep);r.style.setProperty('--boot-wine',c.wine);
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',c.deep);})();`;
+        return html.replace('%THEME_BOOT%', script);
+      }
+    }
+  };
+}
+
 export default defineConfig({
-  plugins: [react(), seoFiles()],
+  plugins: [react(), seoFiles(), themeBoot()],
   build: {
     target: 'es2020',
     cssCodeSplit: false,

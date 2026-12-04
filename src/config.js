@@ -8,6 +8,10 @@ export const SITE = {
   // Needed for canonical links, hreflang, Open Graph URLs and sitemap.xml.
   siteUrl: 'https://skbhushan.netlify.app',
 
+  // Colour theme: 'burgundy', 'navy', 'noir' (black & white) or 'forest'.
+  // Preview any theme without changing this by adding ?theme=navy to a URL.
+  theme: 'burgundy',
+
   // Phone in international format for links, e.g. "+919900000000"
   phone: '+919939085112',
   // How the phone number should be displayed, e.g. "+91 99000 00000"

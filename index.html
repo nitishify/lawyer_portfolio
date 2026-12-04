@@ -19,8 +19,11 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Burgundy from the first paint, so a refresh never flashes white -->
-  <style>html,body{margin:0;background:#35121D}#root:empty{position:fixed;inset:0;background:radial-gradient(90% 70% at 50% 40%,#501C2A,#35121D 70%)}</style>
+  <!-- Theme colour from the first paint, so a refresh never flashes white.
+       The colours and theme list are filled in from src/themes.js and
+       SITE.theme at build time; ?theme=… previews another theme. -->
+  <style>html,body{margin:0;background:var(--boot-deep,#35121D)}#root:empty{position:fixed;inset:0;background:radial-gradient(90% 70% at 50% 40%,var(--boot-wine,#501C2A),var(--boot-deep,#35121D) 70%)}</style>
+  <script>%THEME_BOOT%</script>
 
   <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="/img/portrait.webp" fetchpriority="high">

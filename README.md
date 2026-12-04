@@ -38,6 +38,9 @@ The chosen language is remembered in `localStorage` (`skb-lang`). A returning Hi
 - `src/styles/global.css`: the design system, including the Hindi typography rules (`html[lang="hi"]`)
 - `public/img/`: web-optimised photographs, share image and favicon
 
+## Colour themes
+Four themes are built in: `burgundy` (default), `navy`, `noir` (black & white) and `forest`. Choose the live one with `theme` in `src/config.js`. To preview another without changing anything, add `?theme=navy` (or `noir`, `forest`, `burgundy`) to any URL; the preview lasts for that browser tab's visit. The palettes are in `src/styles/global.css` (`html[data-theme="…"]`), and the colours shown before the stylesheet loads are in `src/themes.js`. Gold, fonts and layout are shared by all themes.
+
 ## Editing text
 Change the string in **both** `en.json` and `hi.json` at the same key. If a Hindi key is missing, the English text shows instead.
 

@@ -42,7 +42,7 @@ function useTilt(stageRef, sectionRef, play, reduce) {
   const glare = useMotionTemplate`radial-gradient(120% 90% at ${gx}% ${gy}%, rgba(255, 236, 200, .26), rgba(255, 236, 200, .06) 38%, transparent 62%)`;
   const shX = useTransform(sx, (v) => -v * 34);
   const shY = useTransform(sy, (v) => 46 - v * 18);
-  const shadow = useMotionTemplate`${shX}px ${shY}px 80px -26px rgba(8, 1, 4, .85)`;
+  const shadow = useMotionTemplate`${shX}px ${shY}px 80px -26px rgba(var(--rgb-abyss), .85)`;
 
   useEffect(() => {
     const el = sectionRef.current;
