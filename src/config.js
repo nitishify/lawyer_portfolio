@@ -6,7 +6,7 @@
 export const SITE = {
   // Final public address of the website, e.g. "https://www.example.in".
   // Needed for canonical links, hreflang, Open Graph URLs and sitemap.xml.
-  siteUrl: '',
+  siteUrl: 'https://skbhushan.netlify.app',
 
   // Phone in international format for links, e.g. "+919900000000"
   phone: '+919939085112',
