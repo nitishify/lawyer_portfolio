@@ -33,6 +33,13 @@
     "switching": "English",
     "brandHome": "Advocate Sunil Kumar Bhushan, home"
   },
+  "theme": {
+    "label": "Colour theme",
+    "burgundy": "Burgundy",
+    "navy": "Navy blue",
+    "noir": "Black & white",
+    "forest": "Forest green"
+  },
   "nav": [
     {
       "id": "top",

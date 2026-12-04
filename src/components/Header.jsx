@@ -5,6 +5,7 @@ import { useNav } from './NavContext';
 import { Button } from './primitives';
 import { Scales } from './Emblem';
 import LangSwitch from './LangSwitch';
+import ThemeSwitch from './ThemeSwitch';
 import { useSite } from '../site';
 
 /* Which section is currently in the middle of the viewport */
@@ -93,6 +94,7 @@ export default function Header({ ready }) {
             </LayoutGroup>
           </nav>
 
+          <ThemeSwitch className="header__theme" />
           <LangSwitch id="lang-head" className="header__lang lang--light" />
           <Button href="#contact" variant={scrolled ? 'gold' : 'outline-light'} className="header__cta">{NAV.find((n) => n.id === 'contact').label}</Button>
 
