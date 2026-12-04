@@ -1,0 +1,710 @@
+{
+  "meta": {
+    "lang": "en",
+    "locale": "en_IN",
+    "homeTitle": "Advocate Sunil Kumar Bhushan | Civil Court, Arrah (Bhojpur), Bihar",
+    "homeDescription": "Advocate Sunil Kumar Bhushan, registered with the Bar Council of Bihar and practising at the Civil Court, Arrah (Bhojpur), in civil law and general practice since 1996.",
+    "articleSuffix": "Legal Resources | Advocate Sunil Kumar Bhushan",
+    "notFoundTitle": "Page not found | Advocate Sunil Kumar Bhushan"
+  },
+  "common": {
+    "advocate": "Advocate",
+    "name": "Sunil Kumar Bhushan",
+    "fullName": "Advocate Sunil Kumar Bhushan",
+    "court": "Civil Court, Arrah (Bhojpur)",
+    "location": "Arrah, Bhojpur, Bihar",
+    "state": "Bihar",
+    "barCouncil": "Bar Council of Bihar",
+    "languages": "Hindi · English",
+    "pending": "To be published",
+    "toBeConfirmed": "To be confirmed",
+    "skip": "Skip to content",
+    "toTop": "Back to top",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "minRead": "{n} min read",
+    "published": "Published",
+    "category": "Category",
+    "readingTime": "Reading time",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "language": "Language",
+    "switching": "English",
+    "brandHome": "Advocate Sunil Kumar Bhushan, home"
+  },
+  "nav": [
+    {
+      "id": "top",
+      "label": "Home"
+    },
+    {
+      "id": "about",
+      "label": "About"
+    },
+    {
+      "id": "practice",
+      "label": "Practice Areas"
+    },
+    {
+      "id": "resources",
+      "label": "Legal Resources"
+    },
+    {
+      "id": "faq",
+      "label": "FAQ"
+    },
+    {
+      "id": "contact",
+      "label": "Contact"
+    }
+  ],
+  "sections": {
+    "top": "Advocate Sunil Kumar Bhushan",
+    "about": "About the Advocate",
+    "practice": "Practice Areas",
+    "journey": "Professional Journey",
+    "philosophy": "Legal Philosophy",
+    "principles": "Guiding Principles",
+    "process": "The Legal Process",
+    "resources": "Legal Resources",
+    "faq": "Frequently Asked Questions",
+    "gallery": "Gallery",
+    "contact": "Contact & Appointments"
+  },
+  "loader": {
+    "caption": "Advocate · Civil Court, Arrah (Bhojpur)"
+  },
+  "disclaimer": {
+    "eyebrow": "Disclaimer",
+    "title": "Before you proceed",
+    "intro": "The Bar Council of India does not permit advocates to solicit work or advertise. By clicking “I Agree” you acknowledge that:",
+    "points": [
+      "there has been no advertisement, solicitation, invitation or inducement of any kind from Advocate Sunil Kumar Bhushan to solicit work through this website;",
+      "you are seeking information of your own accord, for your own understanding;",
+      "the information on this website is general in nature, is not legal advice, and using it does not create an advocate–client relationship."
+    ],
+    "agree": "I Agree"
+  },
+  "hero": {
+    "eyebrow": "Advocate · Civil Court, Arrah (Bhojpur)",
+    "headline": "Committed to Justice.\nGuided by Integrity.",
+    "accent": [
+      "Justice",
+      "Integrity"
+    ],
+    "scroll": "Scroll to explore",
+    "intro": "Registered with the Bar Council of Bihar and practising at the Civil Court, Arrah (Bhojpur) for thirty years, in civil law and general practice.",
+    "ctaPrimary": "Request a Consultation",
+    "ctaSecondary": "Practice Areas",
+    "seal": "Thirty years at the bar · Since 1996 · ",
+    "portraitAlt": "Advocate Sunil Kumar Bhushan in his chambers",
+    "meta": [
+      [
+        "Experience",
+        "30 Years"
+      ],
+      [
+        "Enrolled",
+        "Since 1996"
+      ],
+      [
+        "Registered with",
+        "Bar Council of Bihar"
+      ],
+      [
+        "Practising at",
+        "Civil Court, Arrah (Bhojpur)"
+      ]
+    ]
+  },
+  "about": {
+    "label": "About the Advocate",
+    "heading": "An Advocate Dedicated to\nProfessional Excellence",
+    "accent": [
+      "Excellence"
+    ],
+    "lead": "Advocate Sunil Kumar Bhushan is a registered legal practitioner at the Civil Court, Arrah (Bhojpur), enrolled with the Bar Council of Bihar since 1996.",
+    "paras": [
+      "Over thirty years in practice, his work has been rooted in civil law and general practice — representing clients in trial court matters, assisting with the resolution of disputes and preparing legal documentation.",
+      "Consultations are offered in Hindi and English, so that every client can understand the law that applies to their matter and the procedure that lies ahead."
+    ],
+    "dossierTitle": "Professional profile",
+    "dossier": [
+      {
+        "k": "Bar enrolment",
+        "v": "Enrolled in 1996 · Bar Council of Bihar"
+      },
+      {
+        "k": "Enrolment number",
+        "v": "To be published",
+        "pending": true
+      },
+      {
+        "k": "Court of practice",
+        "v": "Civil Court, Arrah (Bhojpur)"
+      },
+      {
+        "k": "Fields of practice",
+        "v": "Civil Law · General Practice"
+      },
+      {
+        "k": "Experience",
+        "v": "30 years of practice"
+      },
+      {
+        "k": "Languages",
+        "v": "Hindi · English"
+      },
+      {
+        "k": "Educational qualifications",
+        "v": "To be added once confirmed",
+        "pending": true
+      },
+      {
+        "k": "Bar association membership",
+        "v": "To be added once confirmed",
+        "pending": true
+      }
+    ],
+    "philosophyTitle": "Philosophy",
+    "philosophyText": "The law is practised best when it is practised patiently — listening first, reading every document, and preparing each matter as though it will be contested.",
+    "approachTitle": "Approach",
+    "approachText": "Each matter begins with understanding the facts in full, followed by candid advice on the options available, the procedure ahead and what it will ask of the client.",
+    "stamp": "Est.",
+    "photoAlt": "Advocate Sunil Kumar Bhushan in chambers",
+    "stats": {
+      "years": "Years in practice",
+      "enrolled": "Year of enrolment",
+      "registered": "Registered with",
+      "registeredValue": "Bar Council\nof Bihar",
+      "languages": "Languages",
+      "languagesValue": "Hindi\nEnglish"
+    }
+  },
+  "practice": {
+    "label": "Practice Areas",
+    "heading": "Areas of Practice",
+    "accent": [
+      "Practice"
+    ],
+    "lede": "Two registered fields of practice — Civil Law and General Practice — and the work they take in before the Civil Court, Arrah (Bhojpur).",
+    "summaryTitle": "Overview",
+    "subjectsTitle": "Subject matter the field generally covers",
+    "processTitle": "What the process generally involves",
+    "note": "These descriptions explain each field in general terms. Whether a particular matter can be taken up is discussed at consultation.",
+    "consult": "Discuss a matter",
+    "areas": [
+      {
+        "key": "civil",
+        "title": "Civil Law",
+        "kind": "Registered practice field",
+        "summary": "Civil law deals with disputes between private parties about their rights and obligations, and is decided by the civil courts. It is concerned with remedies — a declaration of rights, an injunction, recovery of money or possession — rather than punishment.",
+        "subjects": [
+          "Disputes about immovable property, possession and title",
+          "Suits for recovery of money and disputes arising from contracts",
+          "Injunctions and declarations of rights",
+          "Partition and other civil disputes between co-owners",
+          "Execution of decrees passed by the civil court"
+        ],
+        "process": [
+          "A legal notice, where the law or the circumstances call for one",
+          "Filing of the plaint with the required court fee",
+          "Summons to the other side and filing of the written statement",
+          "Framing of issues, followed by evidence",
+          "Final arguments, judgment and decree",
+          "Execution, appeal or review, where applicable"
+        ]
+      },
+      {
+        "key": "general",
+        "title": "General Practice",
+        "kind": "Registered practice field",
+        "summary": "General practice means advising on the wide range of everyday legal questions people face — understanding which law applies, which court or authority is the right forum, and what a sensible next step would be.",
+        "subjects": [
+          "Preliminary advice on everyday legal concerns",
+          "Identifying the appropriate court, authority or forum",
+          "Responding to legal notices",
+          "Guidance on documents and procedure",
+          "Explaining the options available and their practical consequences"
+        ],
+        "process": [
+          "Understanding the facts and reading the documents",
+          "Identifying the applicable law and the correct forum",
+          "Explaining the available options and the likely procedure",
+          "Agreeing on the next steps"
+        ]
+      },
+      {
+        "key": "trial",
+        "title": "Trial Court Matters",
+        "kind": "Scope of work",
+        "summary": "The trial court is where a case is first heard in full: pleadings are filed, evidence is recorded and witnesses are examined. Careful preparation at this stage shapes the entire course of a case.",
+        "subjects": [
+          "Pleadings and applications before the trial court",
+          "Documentary evidence and its proper production",
+          "Examination and cross-examination of witnesses",
+          "Interim applications, such as those seeking a stay or injunction",
+          "Final arguments"
+        ],
+        "process": [
+          "Appearance and filing of pleadings",
+          "Interim stages and applications",
+          "Recording of evidence",
+          "Final arguments",
+          "Judgment"
+        ]
+      },
+      {
+        "key": "dispute",
+        "title": "Dispute Resolution",
+        "kind": "Scope of work",
+        "summary": "Not every disagreement needs a full trial. Depending on the dispute, negotiation, mediation, a Lok Adalat or a compromise recorded before the court may resolve it — and where they cannot, adjudication remains available.",
+        "subjects": [
+          "Negotiated settlement between the parties",
+          "Mediation and conciliation",
+          "Settlement through a Lok Adalat",
+          "Compromise recorded before the court",
+          "Adjudication where settlement is not possible"
+        ],
+        "process": [
+          "Assessing the dispute and each party’s position",
+          "Exploring whether settlement is realistic",
+          "Recording agreed terms in proper form",
+          "Proceeding to litigation where necessary"
+        ]
+      },
+      {
+        "key": "docs",
+        "title": "Legal Documentation",
+        "kind": "Scope of work",
+        "summary": "Documents with legal effect need to say exactly what is intended. Drafting and reviewing them carefully can prevent disputes later, and ensures that formalities such as stamping and registration are not overlooked.",
+        "subjects": [
+          "Legal notices and replies",
+          "Agreements and contracts",
+          "Affidavits and declarations",
+          "Review of deeds and documents before signing",
+          "Documents required for court proceedings"
+        ],
+        "process": [
+          "Understanding the purpose of the document and the parties involved",
+          "Collecting the facts and supporting papers",
+          "Drafting and review",
+          "Execution, stamping and registration where the law requires them"
+        ]
+      }
+    ]
+  },
+  "band": {
+    "eyebrow": "Since 1996 · Bar Council of Bihar",
+    "title": "Thirty years\nat the Bar.",
+    "accent": [
+      "Bar"
+    ],
+    "text": "Three decades of appearing before the Civil Court, Arrah (Bhojpur), in civil law and general practice: trial court matters, dispute resolution and legal documentation.",
+    "facts": [
+      "Years of practice",
+      "Year of enrolment",
+      "Languages: Hindi & English"
+    ],
+    "photoAlt": "Advocate Sunil Kumar Bhushan in court robes outside a court building",
+    "aria": "Thirty years at the Bar"
+  },
+  "journey": {
+    "label": "Professional Journey",
+    "heading": "A record of practice",
+    "accent": [
+      "practice"
+    ],
+    "lede": "Listed only as published in the advocate’s public directory profile. Entries still to be confirmed are marked.",
+    "items": [
+      {
+        "year": "1996",
+        "title": "Enrolment as an Advocate",
+        "text": "Enrolled to practise as an advocate, registered with the Bar Council of Bihar."
+      },
+      {
+        "year": "Jurisdiction",
+        "label": true,
+        "title": "Civil Court, Arrah (Bhojpur)",
+        "text": "Primary court of practice — representing clients in trial court matters in Bhojpur, Bihar."
+      },
+      {
+        "year": "Practice",
+        "label": true,
+        "title": "Civil Law & General Practice",
+        "text": "Practice across civil law and general practice, including dispute resolution and legal documentation."
+      },
+      {
+        "year": "2026",
+        "title": "Thirty years of practice",
+        "text": "Three decades in the legal profession, with consultation offered in Hindi and English."
+      },
+      {
+        "year": "—",
+        "placeholder": true,
+        "title": "Academic qualifications",
+        "text": "Degrees and institutions to be added once confirmed."
+      },
+      {
+        "year": "—",
+        "placeholder": true,
+        "title": "Bar association & enrolment number",
+        "text": "Bar association membership and enrolment details to be added once confirmed."
+      }
+    ]
+  },
+  "philosophy": {
+    "label": "Legal Philosophy",
+    "statement": "Law is not merely about arguments. It is about responsibility, preparation and the pursuit of justice.",
+    "accent": [
+      "responsibility,",
+      "preparation",
+      "justice."
+    ],
+    "foot": "A statement of the values that guide the practice.",
+    "photoAlt": "Advocate Sunil Kumar Bhushan in a courtroom"
+  },
+  "principles": {
+    "label": "Guiding Principles",
+    "heading": "Principles That Guide\nMy Practice",
+    "accent": [
+      "Practice"
+    ],
+    "lede": "Six principles that shape how every matter is received, prepared and carried through. They describe a way of working — not a promise about any outcome.",
+    "photoAlt": "Advocate Sunil Kumar Bhushan reading a brief in chambers",
+    "items": [
+      {
+        "num": "I",
+        "title": "Preparation and attention to detail",
+        "text": "Facts, documents and procedure are examined thoroughly before a single argument is made."
+      },
+      {
+        "num": "II",
+        "title": "Professional responsibility",
+        "text": "Every matter receives the same seriousness — whether it is a first consultation or a long-running proceeding."
+      },
+      {
+        "num": "III",
+        "title": "Ethical legal practice",
+        "text": "Practice conducted within the standards of professional conduct for advocates — honest advice, even when it is not the easiest to hear."
+      },
+      {
+        "num": "IV",
+        "title": "Clear communication",
+        "text": "Plain explanations in Hindi or English, so that clients understand where their matter stands and what comes next."
+      },
+      {
+        "num": "V",
+        "title": "Respect for the judicial process",
+        "text": "Courtesy to the court, to the opposing side and to the procedure that the law lays down."
+      },
+      {
+        "num": "VI",
+        "title": "Commitment to understanding each matter",
+        "text": "No two matters are alike. Each begins with listening carefully to the client and reading the papers in full."
+      }
+    ]
+  },
+  "process": {
+    "label": "The Legal Process",
+    "heading": "The journey of a\nlegal matter",
+    "accent": [
+      "legal",
+      "matter"
+    ],
+    "lede": "A general outline of how a matter usually moves forward, explained in simple language.",
+    "note": "This is a general outline only. Actual procedures vary according to the nature of the matter, the court or authority concerned and the law that applies.",
+    "steps": [
+      {
+        "title": "Initial Consultation",
+        "text": "You describe the matter in your own words. The advocate listens, asks questions and explains, in general terms, how the law approaches such situations."
+      },
+      {
+        "title": "Understanding the Matter",
+        "text": "The facts are put in order — what happened, when, who is involved and what you hope to achieve."
+      },
+      {
+        "title": "Document Review",
+        "text": "Notices, agreements, deeds, receipts and earlier court papers are read carefully, and any missing documents are identified."
+      },
+      {
+        "title": "Legal Assessment",
+        "text": "The applicable law, the correct forum and the available options are explained candidly, along with the procedure and time each may involve."
+      },
+      {
+        "title": "Court Proceedings, Where Applicable",
+        "text": "If the matter goes to court, pleadings are prepared and filed and the case proceeds through its stages. Some matters are resolved without going to court."
+      },
+      {
+        "title": "Follow-up and Updates",
+        "text": "You are kept informed of hearing dates, developments and the next step required from you."
+      }
+    ]
+  },
+  "resources": {
+    "label": "Legal Resources",
+    "heading": "Legal Knowledge\n& Resources",
+    "accent": [
+      "Resources"
+    ],
+    "lede": "Articles on legal awareness, general legal information and common procedures, written in plain language in English and Hindi.",
+    "notice": "These articles are general information, not legal advice. Laws and procedures change; for your own matter, please consult an advocate.",
+    "searchLabel": "Search articles",
+    "searchPlaceholder": "Search by title or topic…",
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "categories": {
+      "updates": "Legal Updates",
+      "awareness": "Legal Awareness",
+      "general": "General Information",
+      "procedure": "Legal Procedures"
+    },
+    "count": "{n} articles",
+    "countOne": "1 article",
+    "featured": "Featured",
+    "read": "Read article",
+    "empty": "No articles match your search. Try another word, or choose a different category.",
+    "emptyUpdates": "Legal updates will be published here once reviewed by the advocate. Updates are never posted without verification.",
+    "clear": "Clear search",
+    "faqLink": "Looking for quick answers? See the frequently asked questions."
+  },
+  "article": {
+    "back": "All legal resources",
+    "home": "Home",
+    "resources": "Legal Resources",
+    "related": "Related articles",
+    "noticeTitle": "General information only",
+    "noticeText": "This article explains the law in general terms for public awareness. It is not legal advice and does not create an advocate–client relationship. Laws and procedures change, and every matter turns on its own facts.",
+    "ctaTitle": "Have a question about your own matter?",
+    "ctaText": "Specific situations need specific advice. You may send an enquiry to arrange a consultation.",
+    "ctaButton": "Send an enquiry",
+    "toc": "In this article"
+  },
+  "faq": {
+    "label": "Frequently Asked Questions",
+    "heading": "Questions clients\noften ask",
+    "accent": [
+      "often",
+      "ask"
+    ],
+    "lede": "General answers to common questions about consultations, appointments and legal proceedings.",
+    "more": "Have another question? Send an enquiry through the contact form.",
+    "items": [
+      {
+        "q": "What documents should I bring for an initial consultation?",
+        "a": "Bring photocopies of every document connected with the matter — any notice, summons or court order you have received; agreements, deeds, receipts or correspondence; earlier court papers with the case number, if a case is already pending; and an identity proof. A short written timeline of events is also very helpful. Keep your original documents safe and bring them only if asked."
+      },
+      {
+        "q": "How can I arrange an appointment?",
+        "a": "You may send an enquiry through the form on this website, or use the telephone or email details given in the contact section once they are published. Submitting an enquiry does not confirm an appointment — a suitable date and time are confirmed only when the chamber contacts you."
+      },
+      {
+        "q": "What happens during an initial consultation?",
+        "a": "You explain the matter in your own words and share the relevant documents. The advocate may ask questions to understand the facts, explain in general terms how the law applies, outline the options and procedure available, and tell you what further documents may be needed. No consultation can guarantee the outcome of a matter."
+      },
+      {
+        "q": "Can I discuss my matter before visiting the chamber?",
+        "a": "A brief first contact by phone or through the enquiry form is useful for arranging a meeting. Meaningful advice, however, usually depends on reading your documents, so a proper consultation is recommended. Please do not share confidential details through the website form."
+      },
+      {
+        "q": "How can I contact the advocate?",
+        "a": "By telephone or WhatsApp on +91 99390 85112, by email at sunilbhushan@gmail.com, or through the enquiry form. The chamber is at Table No. 26, Civil Court, Arrah (Bhojpur), Bihar."
+      },
+      {
+        "q": "How long does a legal proceeding take?",
+        "a": "It depends on many factors — the nature of the matter, the court’s workload, the number of stages involved, adjournments and the conduct of the parties. No fixed timeline can honestly be promised. You will be kept informed of the progress of your matter at each stage."
+      },
+      {
+        "q": "In which languages are consultations available?",
+        "a": "Consultations are available in Hindi and English."
+      },
+      {
+        "q": "Is the information on this website legal advice?",
+        "a": "No. The content on this website is general information for awareness only. It is not legal advice and does not create an advocate–client relationship. Please seek advice on the specific facts of your matter."
+      }
+    ]
+  },
+  "gallery": {
+    "label": "Gallery",
+    "heading": "In chambers\nand at court",
+    "accent": [
+      "court"
+    ],
+    "lede": "Professional photographs of the advocate in chambers and at court.",
+    "note": "Photographs of seminars, events and professional documents will be added only once they are provided and authorised for publication.",
+    "open": "View photograph",
+    "counter": "{i} of {n}",
+    "dialog": "Photograph viewer",
+    "items": [
+      {
+        "src": "/img/portrait.webp",
+        "w": 1000,
+        "h": 1334,
+        "cat": "Portrait",
+        "alt": "Advocate Sunil Kumar Bhushan seated in his chambers, in advocate’s robes",
+        "caption": "In chambers"
+      },
+      {
+        "src": "/img/court-exterior.webp",
+        "w": 799,
+        "h": 535,
+        "cat": "Court",
+        "alt": "Advocate Sunil Kumar Bhushan in court robes outside a court building",
+        "caption": "Outside the court"
+      },
+      {
+        "src": "/img/chambers-thought.webp",
+        "w": 725,
+        "h": 790,
+        "cat": "Chambers",
+        "alt": "Advocate Sunil Kumar Bhushan in thought, in chambers",
+        "caption": "Considering a matter"
+      },
+      {
+        "src": "/img/courtroom.webp",
+        "w": 449,
+        "h": 476,
+        "cat": "Court",
+        "alt": "Advocate Sunil Kumar Bhushan in a courtroom",
+        "caption": "In the courtroom"
+      },
+      {
+        "src": "/img/preparation.webp",
+        "w": 338,
+        "h": 476,
+        "cat": "Chambers",
+        "alt": "Advocate Sunil Kumar Bhushan reading a brief",
+        "caption": "Preparing a brief"
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact & Appointments",
+    "heading": "Begin with a\nconversation.",
+    "accent": [
+      "conversation"
+    ],
+    "lede": "To arrange a consultation, send an enquiry or use the contact details below. Consultations are available in Hindi and English.",
+    "labels": {
+      "advocate": "Advocate",
+      "chamber": "Chamber",
+      "phone": "Telephone",
+      "email": "Email",
+      "court": "Court",
+      "languages": "Languages"
+    },
+    "call": "Call",
+    "write": "Email",
+    "whatsapp": "WhatsApp",
+    "waText": "Hello, I would like to request a consultation.",
+    "mapTitle": "Map: Civil Court, Arrah, Bhojpur, Bihar",
+    "mapCaption": "Civil Court, Bhojpur — the chamber address will be added once confirmed.",
+    "appointmentNote": "An enquiry is a request only. An appointment is confirmed when the chamber contacts you.",
+    "stepsTitle": "How an enquiry works",
+    "steps": [
+      {
+        "title": "Send your enquiry",
+        "text": "Share your contact details and a brief outline of the matter. Please do not include confidential details."
+      },
+      {
+        "title": "The chamber reviews it",
+        "text": "Your enquiry is read and you are contacted by your preferred method."
+      },
+      {
+        "title": "An appointment is fixed",
+        "text": "A date and time are agreed with you. Only then is the appointment confirmed."
+      }
+    ],
+    "mapOpen": "Open in Google Maps",
+    "seal": "Consultations in Hindi & English · Civil Court, Arrah (Bhojpur) · "
+  },
+  "form": {
+    "title": "Appointment enquiry",
+    "note": "Fields marked * are required.",
+    "name": "Full name *",
+    "phone": "Phone number *",
+    "email": "Email",
+    "emailRequired": "Email *",
+    "method": "Preferred contact method *",
+    "methods": {
+      "phone": "Phone call",
+      "whatsapp": "WhatsApp",
+      "email": "Email"
+    },
+    "category": "Matter category *",
+    "categories": [
+      "Civil matter",
+      "General legal matter",
+      "Trial court matter",
+      "Dispute resolution",
+      "Legal documentation",
+      "Other"
+    ],
+    "date": "Preferred appointment date",
+    "dateHint": "Optional. The final date is confirmed by the chamber.",
+    "message": "Brief description of the matter *",
+    "consent": "I understand that submitting this form does not confirm an appointment or create an advocate–client relationship, and that I should not share confidential details here.",
+    "submit": "Send Enquiry",
+    "sending": "Sending…",
+    "company": "Company",
+    "errors": {
+      "name": "Please enter your full name.",
+      "phoneEmpty": "Please enter a phone number.",
+      "phone": "Please enter a valid 10-digit mobile number.",
+      "email": "Please enter a valid email address.",
+      "emailRequired": "Please enter an email address, as you prefer to be contacted by email.",
+      "method": "Please choose how you would like to be contacted.",
+      "category": "Please choose a matter category.",
+      "date": "Please choose a date from tomorrow onwards.",
+      "message": "Please describe the matter briefly (at least 15 characters).",
+      "consent": "Please confirm you have read this note."
+    },
+    "status": {
+      "invalid": "Please review the highlighted fields.",
+      "sending": "Sending your enquiry…",
+      "failed": "Sorry, the enquiry could not be sent just now. Please check your connection and try again.",
+      "mailto": "Your email app has opened with the enquiry ready to send.",
+      "whatsapp": "WhatsApp has opened with your enquiry ready to send.",
+      "setup": "Thank you. Online enquiries are still being set up, so this enquiry has not been sent. In the meantime, please call +91 99390 85112 or write to sunilbhushan@gmail.com."
+    },
+    "sent": {
+      "title": "Thank you.",
+      "text": "Your enquiry has been sent. Please note that this does not confirm an appointment — the chamber will contact you to confirm a suitable date and time.",
+      "again": "Send another enquiry"
+    },
+    "summary": {
+      "subject": "Appointment enquiry",
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "method": "Preferred contact",
+      "category": "Matter",
+      "date": "Preferred date"
+    },
+    "kicker": "Consultation request",
+    "progress": "{n} of {total} required details completed",
+    "privacy": "Your details are used only to respond to this enquiry and are not shared."
+  },
+  "footer": {
+    "advocate": "Advocate",
+    "navigate": "Navigate",
+    "contact": "Contact",
+    "resources": "Legal Resources",
+    "phonePending": "Telephone to be published",
+    "emailPending": "Email to be published",
+    "disclaimerLead": "Disclaimer.",
+    "disclaimer": "In accordance with the rules of the Bar Council of India, this website is not intended to advertise or solicit work. Its content is for general information only, does not constitute legal advice, and does not create an advocate–client relationship. Readers should seek specific advice on their own matters.",
+    "rights": "All rights reserved.",
+    "viewDisclaimer": "View full disclaimer",
+    "tagline": "Committed to justice. Guided by integrity.",
+    "about": "Advocate practising at the Civil Court, Arrah (Bhojpur), in civil law and general practice. Consultations in Hindi and English.",
+    "top": "Back to top",
+    "court": "Court"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or may have moved.",
+    "home": "Return to the home page"
+  }
+}

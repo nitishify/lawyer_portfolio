@@ -1,0 +1,130 @@
+{
+  "preparing-for-your-first-consultation": {
+    "title": "Preparing for your first consultation with an advocate",
+    "excerpt": "What to bring, what to write down beforehand and what to expect — so that the first meeting is as useful as possible.",
+    "body": [
+      { "p": "A first consultation is where an advocate begins to understand your situation. The better prepared you are, the more useful that meeting can be. This article explains, in general terms, how to prepare." },
+      { "h": "Write down what happened, in order" },
+      { "p": "Before the meeting, prepare a short timeline: the important dates, what happened on each, and who was involved. Memory is often uncertain under stress, and a written note helps you avoid missing a detail that may turn out to matter." },
+      { "h": "Collect your documents" },
+      { "p": "Bring photocopies of every paper connected with the matter. Depending on the situation, these may include:" },
+      { "ul": [
+        "any notice, summons or court order you have received, with the envelope if it shows the date of delivery;",
+        "agreements, deeds, receipts, bills and bank records;",
+        "letters, emails or messages exchanged with the other side;",
+        "earlier court papers and the case number, if a case is already pending;",
+        "an identity proof."
+      ] },
+      { "p": "Keep your original documents safe, and bring them only if you are asked to." },
+      { "h": "Note your questions" },
+      { "p": "List the questions you want answered — about your options, the likely procedure, the documents still needed and the next step. It is easy to forget a question once the conversation begins." },
+      { "h": "Be complete and candid" },
+      { "p": "Share the unfavourable facts as well as the favourable ones. Advice can only be as sound as the information it is based on, and a fact that surfaces late can change the assessment of a matter." },
+      { "h": "What a consultation cannot do" },
+      { "p": "A consultation can explain the law that may apply, the options available and the procedure ahead. No advocate can honestly guarantee the outcome of a matter, which depends on the facts, the evidence and the decision of the court." }
+    ]
+  },
+  "stages-of-a-civil-suit": {
+    "title": "The stages of a civil suit: a general overview",
+    "excerpt": "From the filing of the plaint to the execution of a decree — how a civil suit usually moves through the court.",
+    "body": [
+      { "p": "Civil suits in India are governed mainly by the Code of Civil Procedure, 1908, along with the rules of the court concerned. Every case is different, but most civil suits pass through a broadly similar sequence of stages." },
+      { "h": "1. Filing of the plaint" },
+      { "p": "A suit begins when the plaintiff files a plaint — a written statement of the facts and of the relief sought — in the court that has jurisdiction, along with the required court fee and supporting documents." },
+      { "h": "2. Summons and written statement" },
+      { "p": "The court issues summons to the defendant, who then files a written statement in reply within the time allowed by law. The defendant may also raise a counter-claim or set-off where the law permits." },
+      { "h": "3. Framing of issues" },
+      { "p": "After examining the pleadings, the court frames the issues — the specific questions of fact and law that must be decided. The issues define what each side will need to prove." },
+      { "h": "4. Evidence" },
+      { "p": "Each side produces documents and examines its witnesses, who may then be cross-examined by the other side. This is often the longest stage of a suit." },
+      { "h": "5. Arguments and judgment" },
+      { "p": "Once the evidence is complete, both sides present final arguments. The court then delivers its judgment, followed by a decree that formally records what has been decided." },
+      { "h": "6. Execution, appeal or review" },
+      { "p": "If the decree is not complied with, the successful party may apply for its execution. A party dissatisfied with the decision may consider an appeal or a review, within the time and on the grounds provided by law." },
+      { "h": "Interim applications" },
+      { "p": "At various points, either side may file interim applications — for example, seeking a temporary injunction to preserve the position until the suit is decided." },
+      { "p": "The time each stage takes varies widely. Settlement remains possible at many stages, and the court may encourage the parties to explore it." }
+    ]
+  },
+  "free-legal-aid-in-india": {
+    "title": "Free legal aid in India: who can apply and how",
+    "excerpt": "The Legal Services Authorities Act, 1987 provides free legal services to eligible persons. Here is a general guide to who qualifies and where to apply.",
+    "body": [
+      { "p": "Article 39A of the Constitution of India directs the State to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities. The Legal Services Authorities Act, 1987 gives effect to this through a network of legal services institutions." },
+      { "h": "Who is eligible" },
+      { "p": "Under the Act, the following persons are generally entitled to free legal services:" },
+      { "ul": [
+        "members of the Scheduled Castes and Scheduled Tribes;",
+        "women and children;",
+        "persons with disabilities;",
+        "victims of trafficking in human beings or of forced labour;",
+        "victims of mass disasters, ethnic violence, caste atrocities, floods, droughts, earthquakes or industrial disasters;",
+        "industrial workmen;",
+        "persons in custody, including in a protective home, juvenile home or psychiatric hospital;",
+        "persons whose annual income is below the limit prescribed by the State Government."
+      ] },
+      { "h": "What free legal services include" },
+      { "p": "Legal services may include legal advice, representation by an advocate in court proceedings, payment of court fees and other expenses, and help with preparing documents." },
+      { "h": "Where to apply" },
+      { "p": "Every district has a District Legal Services Authority, usually functioning from the district court complex. Applications can also be made to the State Legal Services Authority or to the legal services committee at the sub-division level. An application normally describes the matter briefly and states the ground of eligibility." },
+      { "p": "The income limit and the procedure can differ from state to state and change from time to time, so it is worth confirming the current requirements with the legal services authority concerned." }
+    ]
+  },
+  "lok-adalat-and-mediation": {
+    "title": "Lok Adalat and mediation: resolving disputes without a full trial",
+    "excerpt": "Many disputes can be settled by agreement. A general look at how Lok Adalats and mediation work, and what a settlement means.",
+    "body": [
+      { "p": "A full trial is not the only way to resolve a dispute. Indian law provides several methods through which parties can reach a settlement, often more quickly and at lower cost." },
+      { "h": "Lok Adalat" },
+      { "p": "Lok Adalats are organised under the Legal Services Authorities Act, 1987. They help parties settle disputes by compromise — both cases already pending in court and disputes that have not yet reached court." },
+      { "ul": [
+        "A Lok Adalat does not decide a dispute by itself; a settlement depends on the agreement of the parties.",
+        "An award of a Lok Adalat is deemed to be a decree of a civil court. It is final and binding on the parties, and no appeal lies against it.",
+        "Where a pending case is settled, the court fee already paid may be refunded in the manner provided by law.",
+        "If no settlement is reached, the case returns to the regular court process."
+      ] },
+      { "p": "National Lok Adalats are held periodically across the country, and Permanent Lok Adalats deal with certain disputes relating to public utility services." },
+      { "h": "Mediation" },
+      { "p": "In mediation, a neutral mediator helps the parties talk and explore a settlement, but does not impose a decision. Section 89 of the Code of Civil Procedure, 1908 allows a court to refer a dispute to settlement methods such as mediation, conciliation or a Lok Adalat where it appears that a settlement may be possible." },
+      { "h": "Is settlement always the right choice?" },
+      { "p": "Not necessarily. A settlement is suitable only if its terms protect your interests and are recorded in proper legal form. It is sensible to understand your legal position before agreeing to any terms." }
+    ]
+  },
+  "responding-to-a-legal-notice": {
+    "title": "Received a legal notice? What to do next",
+    "excerpt": "A legal notice should never be ignored. A general guide to reading it, noting the time limits and preparing a response.",
+    "body": [
+      { "p": "A legal notice is a formal written communication, usually sent before legal proceedings begin, setting out a claim or a grievance and asking the recipient to do something. Receiving one can be worrying, but a calm, careful response is what matters." },
+      { "h": "Why notices are sent" },
+      { "p": "Sometimes a notice is simply a step towards settlement. In certain situations the law requires one. For example, Section 80 of the Code of Civil Procedure, 1908 generally requires a notice before a suit is filed against the Government or a public officer, and under Section 138 of the Negotiable Instruments Act, 1881 a notice must be sent to the drawer of a dishonoured cheque, who then has fifteen days to pay." },
+      { "h": "What to do on receiving a notice" },
+      { "ul": [
+        "Note the date on which you received it, and keep the envelope.",
+        "Read it carefully: who has sent it, what is claimed, and whether a time limit is stated.",
+        "Collect every document connected with the subject of the notice.",
+        "Do not ignore it, and avoid replying in haste or in anger.",
+        "Seek advice before responding, especially where time limits apply."
+      ] },
+      { "h": "Replying to a notice" },
+      { "p": "A reply should state your position clearly and accurately, deal with the allegations made and preserve your rights. Statements made in a reply may later be relied upon in court, so it should be prepared with care." },
+      { "p": "Whether a reply is required, and what it should say, depends on the facts of each case. This article is general information only." }
+    ]
+  },
+  "before-you-sign-a-legal-document": {
+    "title": "Before you sign: why legal documents deserve careful reading",
+    "excerpt": "Agreements, deeds and affidavits have lasting legal effect. A few general precautions can prevent disputes later.",
+    "body": [
+      { "p": "Many legal disputes begin with a document that was signed in a hurry. Once signed, a document can bind you for years, so it deserves careful attention before you put your name to it." },
+      { "h": "Read the whole document" },
+      { "p": "Read every page, including the schedules and annexures. Make sure that names, addresses, property descriptions, amounts and dates are correct, and that the document says what you have actually agreed." },
+      { "h": "Do not sign blank or incomplete papers" },
+      { "p": "Never sign blank stamp papers, blank sheets or documents with spaces left to be filled in later. Strike out unused space where appropriate." },
+      { "h": "Stamp duty and registration" },
+      { "p": "Many documents must be stamped under the stamp law applicable in the state. A document that is not duly stamped may not be admitted in evidence until the deficient duty and any penalty are paid. Certain documents — such as deeds transferring immovable property — must also be registered under the Registration Act, 1908." },
+      { "h": "Keep copies" },
+      { "p": "Keep a complete copy of every document you sign, along with receipts for payments made and any registration records." },
+      { "h": "Ask before you sign" },
+      { "p": "If any clause is unclear, ask for it to be explained before signing. Having an important document reviewed in advance is almost always simpler than resolving a dispute about it later." }
+    ]
+  }
+}
